@@ -18,3 +18,18 @@ USB-накопитель следует отформатировать, и пр�
 
 [Как отформатировать флешку в ext4 на роутере](https://github.com/MikhZo/ONMP_RU/wiki/%D0%9A%D0%B0%D0%BA-%D0%BE%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-%D1%84%D0%BB%D0%B5%D1%88%D0%BA%D1%83-%D0%BA%D0%B0%D0%BA-ext4-%D0%BD%D0%B0-%D1%80%D0%BE%D1%83%D1%82%D0%B5%D1%80%D0%B5)
 
+# Установка в один клик
+
+Используйте следующую команду для установки в один клик. Этот скрипт поддерживает только разделы ext4.
+
+Запустите команду, выберите раздел для установки и дождитесь завершения установки.
+
+`$ sh -c "$(curl -kfsSL https://raw.githubusercontent.com/xzhih/ONMP/master/lede-ent.sh)"`
+
+В случае ошибки "curl невозможно найти" можно использовать следующий набор команд:
+
+`$ cd /tmp`
+`$ wget -c -O https://raw.githubusercontent.com/xzhih/ONMP/master/lede-ent.sh`
+`$ chmod +x ./lede-ent.sh`
+`$ ./lede-ent.sh`
+
