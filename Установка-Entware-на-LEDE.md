@@ -46,18 +46,28 @@ USB-накопитель следует отформатировать, и пр�
 
 После того как проблем с разделом и форматированием не будет, приступаем к монтированию.
 
-`$ mkdir /mnt/onmp
-# Способ монтирования 1
-$ mount -t ext4 /dev/sda1 /mnt/onmp/
-# Проверяем
-$ df -h
-Filesystem                Size      Used Available Use% Mounted on
-/dev/sda1               975.5M      2.5M    906.6M   0% /mnt/onmp
-# Убеждаемся, что диск подмонтирован
+## Способ монтирования 1
 
-# Способ монтирования 2 (предпочтительный)
-$ vi /etc/fstab # Нажмите i, чтобы отредактировать файл
-# <file system> <mount point> <type> <options> <dump> <pass>
-/dev/sda1 /mnt/onmp ext4 defaults 0 1 # добавьте эту строку
-# Нажмите Esc и введите двоеточие `:`, введите wq и нажмите Enter, чтобы сохранить.
-$ mount -a`
+`$ mkdir /mnt/onmp`
+`$ mount -t ext4 /dev/sda1 /mnt/onmp/`
+
+## Способ монтирования 2 (предпочтительный)
+
+`$ vi /etc/fstab` 
+Нажмите i, чтобы отредактировать файл
+
+`# <file system> <mount point> <type> <options> <dump> <pass>`
+добавьте строку:
+`  /dev/sda1     /mnt/onmp     ext4    defaults  0      1`
+
+Нажмите Esc и введите двоеточие `:`, введите wq и нажмите Enter, чтобы сохранить
+
+Подмонтируйте
+`$ mount -a`
+
+Проверяем
+`$ df -h`
+`Filesystem                Size      Used Available Use% Mounted on`
+`/dev/sda1               975.5M      2.5M    906.6M   0% /mnt/onmp`
+
+Убеждаемся, что диск подмонтирован
