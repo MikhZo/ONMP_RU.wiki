@@ -1,4 +1,4 @@
-1. Установка Entware
+# 1. Установка Entware
 
 Установка Entware на LEDE
 
@@ -8,6 +8,7 @@
 
 Установка Entware на Keenetic
 
-2. Установка ONMP
+# 2. Установка ONMP
 
 Команда: копировать->вставить->нажать Enter
+` $ sh -c "$(curl -kfsSl https://raw.githubusercontent.com/xzhih/ONMP/master/oneclick.sh)"`
