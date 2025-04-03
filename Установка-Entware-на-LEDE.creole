@@ -79,3 +79,73 @@ USB-накопитель следует отформатировать, и пр�
 `/dev/sda1               975.5M      2.5M    906.6M   0% /mnt/onmp`
 
 Убеждаемся, что диск подмонтирован
+
+## Автоматическое монтирование раздела при загрузке
+
+`$ vi /etc/rc.local`
+
+Редактируем файл rc.local, используя редактор vim (как описано выше)
+
+`mount -a`
+
+`exit 0`
+
+Добавьте команду монтирования перед exit 0, чтобы автоматически выполнить монтирование после загрузки.
+
+# Установка и использование Entware
+
+## 1. Установка opt
+
+Создайте пустую папку `opt` на USB-накопителе
+
+`$ mkdir /mnt/onmp/opt`
+
+Создайте папку `opt` в корневом каталоге системы и слинкуйте с папкой `opt` на USB-накопителе.
+
+`$ mkdir /opt`
+
+`$ mount -o bind /mnt/onmp/opt /opt`
+
+Для проверки монтирования / линковки можно использовать команды `mount` или `df -h`.
+
+## 2. Установка Entware
+
+Для разных архитектур процессоров предусмотрены различные репозитории Entware. Для того, чтобы узнать архитектуру процессора, используйте команду `uname -m`.
+
+* armv5
+
+`$ wget -O - http://bin.entware.net/armv5sf-k3.2/installer/generic.sh | /bin/sh`
+
+* armv7
+
+`$ wget -O - http://bin.entware.net/armv7sf-k3.2/installer/generic.sh | /bin/sh`
+
+* armv8 (aarch64)
+
+`$ wget -O - http://bin.entware.net/aarch64-k3.10/installer/generic.sh | /bin/sh`
+
+* x64(86)
+
+`$ wget -O - http://bin.entware.net/x64-k3.2/installer/generic.sh | /bin/sh`
+
+* x86
+
+`$ wget -O - http://bin.entware.net/x86-k2.6/installer/generic.sh | /bin/sh`
+
+* MIPSEL
+
+`$ wget -O - http://bin.entware.net/mipssf-k3.4/installer/generic.sh | /bin/sh`
+
+* MIPS
+
+`$ wget -O - http://bin.entware.net/mipselsf-k3.4/installer/generic.sh | /bin/sh`
+
+После ввода команды установка запустится сама.
+
+Если появляются следующие результаты, это означает успех. 
+
+{{{Info: Congratulations!}}}
+{{{Info: If there are no errors above then Entware was successfully initialized.}}}
+
+Если установка была не успешной, очистите папку `opt` на USB-накопителе и повторите попытку.
+
