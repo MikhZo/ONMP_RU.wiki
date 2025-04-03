@@ -50,12 +50,15 @@ USB-накопитель следует отформатировать, и пр�
 
 ## Способ монтирования 2 (предпочтительный)
 
-    $ vi /etc/fstab` 
-    # Нажмите i, чтобы редактировать файл
-    # отобразится:
-    # <file system> <mount point> <type> <options> <dump> <pass>
-    # добавьте строку:
-      /dev/sda1     /mnt/onmp     ext4    defaults  0      1
+`$ vi /etc/fstab`
+
+Нажмите "i", чтобы редактировать файл, отобразится строка:
+
+`<file system> <mount point> <type> <options> <dump> <pass>`
+
+Под ней добавьте строку:
+
+`/dev/sda1     /mnt/onmp     ext4    defaults  0      1`
 
 Нажмите Esc и введите двоеточие `:`, введите `wq` и нажмите Enter, чтобы сохранить
 
