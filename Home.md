@@ -15,6 +15,7 @@ Entware - это репозиторий программного обеспеч�
 **# 2. Установка ONMP**
 
 Команда: копировать->вставить->нажать Enter
+
 ` $ sh -c "$(curl -kfsSl https://raw.githubusercontent.com/xzhih/ONMP/master/oneclick.sh)"`
 
 3. Другое
