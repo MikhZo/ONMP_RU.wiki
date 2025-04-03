@@ -144,8 +144,8 @@ USB-накопитель следует отформатировать, и пр�
 
 Если появляются следующие результаты, это означает успех. 
 
-(({Info: Congratulations!
-Info: If there are no errors above then Entware was successfully initialized.}))
+    Info: Congratulations!
+    Info: If there are no errors above then Entware was successfully initialized.
 
 Если установка была не успешной, очистите папку `opt` на USB-накопителе и повторите попытку.
 
