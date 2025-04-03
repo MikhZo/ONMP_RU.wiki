@@ -10,7 +10,6 @@ Entware - это репозиторий программного обеспеч�
 
 [Установка Entware на Padavan](https://github.com/MikhZo/ONMP_RU/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Entware-%D0%BD%D0%B0-Padavan)
 
-Установка Entware на Keenetic
 [Установка Entware на Keenetic](https://github.com/MikhZo/ONMP_RU/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Entware-%D0%BD%D0%B0-Keenetic)
 
 **# 2. Установка ONMP**
