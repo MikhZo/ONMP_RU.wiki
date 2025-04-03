@@ -28,13 +28,13 @@ USB-накопитель следует отформатировать, и пр�
 
 В случае ошибки "curl невозможно найти" можно использовать следующий набор команд:
 
-`$ cd /tmp
+`$ cd /tmp`
 
-$ wget -c -O https://raw.githubusercontent.com/xzhih/ONMP/master/lede-ent.sh
+`$ wget -c -O https://raw.githubusercontent.com/xzhih/ONMP/master/lede-ent.sh`
 
-$ chmod +x ./lede-ent.sh
+`$ chmod +x ./lede-ent.sh`
 
-$ ./lede-ent.sh`
+`$ ./lede-ent.sh`
 
 В случае, если во время установки "в один клик" возникает ошибка или Entware завершается сбоем после перезапуска, можно использовать установку вручную.
 
